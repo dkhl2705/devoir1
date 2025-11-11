@@ -1,0 +1,1068 @@
+/* General */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    list-style: none;
+}
+
+/**** header ****/
+
+header{
+    padding: 6px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+   background-color:bisque;
+}
+.first-div{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.3em;
+}
+
+.second-div1 nav{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+} 
+.second-div1 ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.second-div1 h1{
+    font-size: 20px;
+    margin-top: -0.35em;
+    font-weight: bold;
+}
+.second-div2{
+    display: flex;
+    gap: 25px;
+}
+.second-div2 input{
+    border-radius: 20px;
+    border: 1px solid;
+    padding: 0 0 0 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: black;
+    
+}
+:root {
+    --primary: #2c3e50;
+    --background: #f8f9fa;
+}
+
+.language-picker {
+    position: fixed;
+    top: 70px;
+    right: 20px;
+    display: flex;
+    gap: 15px;
+    z-index: 1100;
+}
+
+.select-container {
+    position: relative;
+    min-width: 180px;
+}
+
+.select-btn {
+    width: 10em;
+    padding: 6px 8px;
+    background: white;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px; /* fixed missing value */
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease;
+}
+
+.select-btn:hover {
+    border-color: var(--primary);
+    box-shadow: 0 4px 12px rgba(44, 62, 80, 0.1);
+    transform: translateY(-1px);
+}
+
+.flag {
+    width: 24px;
+    height: 16px;
+    background-size: cover;
+    border-radius: 2px;
+}
+.cart-count {
+    /* Positionnement */
+    position: absolute;
+    top: 5px; /* Ajuster si nécessaire */
+    right: 5px; /* Ajuster si nécessaire */
+    
+    /* Apparence du badge */
+    background-color: var(--accent-color, #007bff); /* Le bleu de FAB Shopping */
+    color: white;
+    font-size: 0.7em; /* Taille de police réduite */
+    font-weight: bold;
+    
+    /* Forme */
+    padding: 2px 6px;
+    border-radius: 50%; /* Rendre le badge circulaire */
+    min-width: 18px; /* Assure une bonne taille même pour un seul chiffre */
+    text-align: center;
+    line-height: 1.4;
+    
+    /* Animation (Optionnel) */
+    transition: transform 0.2s ease-in-out; 
+}
+
+.cart-count:hover {
+    transform: scale(1.1); /* Léger effet au survol */
+}
+/* Dropdown hidden by default. When opened it fades+slides down. */
+.dropdown {
+    position: absolute;
+    top: 110%;
+    width: 100%;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    max-height: 300px;
+    overflow-y: auto;
+    display: none;
+    opacity: 0;
+    transform-origin: top center;
+    transform: translateY(-6px) scaleY(0.98);
+    transition: opacity 200ms ease, transform 200ms ease;
+}
+
+/* when dropdown is shown */
+.dropdown.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+}
+
+.option {
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.08s ease;
+}
+
+.option:hover {
+    background: #f8f9fa;
+    transform: translateX(4px);
+}
+
+/* Smooth scrolling for the dropdown list */
+.dropdown {
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+}
+
+/* Optional automatic marquee-like vertical scroll purely in CSS.
+   This makes the list continuously scroll upward. Use by adding
+   the class `.auto-scroll` to the `.dropdown` element. Notes:
+   - Pure CSS auto-scroll will loop only if the list content is
+     duplicated inside the dropdown (or you accept a gap).
+   - For a perfect seamless loop, prefer a small JS helper that
+     clones the list items and animates translateY.
+*/
+.dropdown.auto-scroll .options-wrapper {
+    display: block;
+    animation: verticalScroll 12s linear infinite;
+}
+
+@keyframes verticalScroll {
+    0%   { transform: translateY(0); }
+    100% { transform: translateY(-50%); }
+}
+
+/* Keep existing .show helper (compatible) */
+.show { display: block; }
+/* ICI COMMENCE LA SECTION1 */
+.section1{
+    background-color: beige;
+    margin-top: -1em;
+}
+.div4-section1{
+    margin-top: 5em;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 0 0 40px;
+    text-align: center;
+    
+}
+.div4-section1 img{
+    margin-top: -0.4em;
+}
+.div4-section1 p{
+    margin-left: 20em;
+    margin-top: 0.05em;
+}
+.fade-text {
+  font-size: 18px;
+  font-weight: bold;
+  animation: fadeColor 10s infinite alternate;
+  transition: opacity 0.8s ease-in-out;
+}
+
+@keyframes fadeColor {
+  0% { color: #ff6600; }
+  50% { color: #0066ff; }
+  100% { color: #00cc66; }
+}
+.div1section2{
+    position: relative;
+    overflow: hidden;
+    
+}
+.supperpose{
+    position: absolute;
+    top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   z-index: 1;
+   text-align: center;
+   margin-top: 18em;
+}
+.btns{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 2em;
+}
+.btns1{
+    border: 1px solid black;
+    padding: 10px 40px 10px 40px;
+    text-decoration: none;
+    color: white;       
+    background-color: black;
+    border-radius: 5px;
+    border: none;
+}
+.btns2{
+    border: 1px solid black;
+    padding: 10px 40px 10px 40px;
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    border: none;
+    border-radius: 5px;
+}
+.btns1:hover{
+    background-color: #0066ffb4;
+}
+.btns2:hover{
+    background-color: rgba(245, 245, 220, 0.721);
+}
+/* ICI COMMENCE LA SECTION3 */
+.section3{
+    padding: 10px 0; /* small spacing for section 3 */
+}
+.div1-section3{
+    padding: 20px;
+}
+.section3 p{
+    text-align: center;
+    margin-top: 2em;
+}
+.slogan {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2C3E50;
+}
+.mini-slogan{
+    letter-spacing: 1px;
+}
+/* ICI COMMNCE LA SECTION4 */
+.section4{
+    padding: 20px;
+}
+.section4 .para1{
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.first_div_section4{
+    margin-top: 4em;
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Product card: image overlay with buy button sliding from right to left */
+.product-card{
+    width: 250px;
+    text-align: center;
+}
+.product-card .image-wrap{
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+.product-card img{
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 260ms ease;
+}
+
+/* Overlay image behavior: stack all images and animate opacity when swapping */
+.image-wrap{
+    position: relative;
+    width: 250px;
+    height: 250px;
+}
+.image-wrap img{
+    position: absolute;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover;
+    transition: opacity 260ms ease, transform 260ms ease;
+    opacity: 0;
+}
+.image-wrap img.visible{
+    opacity: 1;
+}
+.product-card .buy-link{
+    position: absolute;
+    left: 50%;
+    bottom: 12px; /* positioned near the bottom of the image */
+    transform: translateX(-50%) translateY(120%); /* start hidden below */
+    background: var(--primary); /* use site primary color */
+    color: #ffffff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.18);
+    transition: transform 320ms cubic-bezier(.2,.9,.2,1), opacity 220ms ease;
+    opacity: 0;
+}
+.product-card:hover img{
+    transform: scale(1.04);
+}
+.product-card:hover .buy-link{
+    transform: translateX(-50%) translateY(0); /* slide up into view */
+    opacity: 1;
+}
+
+/* Slight delay for stagger if needed */
+.product-card .buy-link{ transition-delay: 60ms; }
+
+/* Make the grid responsive */
+@media (max-width: 900px){
+    .first_div_section4{ flex-wrap: wrap; gap: 24px; justify-content: center; }
+    .product-card{ width: 220px; }
+}
+.liens1{
+    display: block;
+    width: fit-content;
+    margin: 2.5em auto 0 auto; /* center horizontally */
+    background: #222;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+.liens1:hover{
+    background: #000;
+    transform: translateY(-2px);
+}
+
+/* Responsive: full-width CTA on small screens */
+@media (max-width: 600px){
+    .liens1{
+        display: block;
+        width: calc(100% - 40px);
+        max-width: 420px;
+        margin: 1.5rem auto 0 auto;
+        padding: 12px 18px;
+    }
+}
+
+.liens1:focus{
+    outline: 3px solid rgba(0,102,255,0.25);
+    outline-offset: 3px;
+}
+/* Price styles */
+.para3{
+    margin-top: 0.5em;
+    font-size: 0.95rem;
+    color: #333;
+}
+.para3 .old-price{
+    text-decoration: line-through;
+    color: #888;
+    margin-right: 8px;
+    font-size: 0.9rem;
+}
+.para3 .current-price{
+    color: #e53935; /* promo color */
+    font-weight: 700;
+    margin-left: 4px;
+}
+.discount-badge{
+    display: none;
+    background: #e53935;
+    color: white;
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    border-radius: 6px;
+    margin-left: 8px;
+}
+.section5{
+    padding: 30px;
+}
+.collection-paragraph{
+    max-width: 760px;
+    margin: 12px auto 0 auto;
+    text-align: center;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.5;
+    padding: 0 12px;
+    margin-top: 2em;
+}
+
+/* ici commence la section 6*/
+
+.section6{
+    padding: 20px 0;
+}
+.section6 p{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 2em;
+    font-weight: bold;
+}
+.div1_section6 {
+    display: flex;
+    gap: 20px; 
+    margin-left: 9em;
+    margin-top: 2em;
+}
+.para1 {
+    /* Centrage du texte */
+    text-align: center; 
+    
+    /* Taille de police pour une lisibilité optimale */
+    font-size: 1.5em; /* Environ 24px, idéal pour un titre accrocheur */
+    
+    /* Marge pour le positionner et le séparer des autres éléments */
+    margin: 40px auto; 
+    
+    /* Poids de police pour donner de l'impact */
+    font-weight: bold; 
+    
+    /* Couleur du texte (typiquement noir ou gris foncé) */
+    color: #333333; 
+    
+    /* Largeur maximale pour que le texte ne s'étende pas trop sur les grands écrans */
+    max-width: 800px;
+    
+    /* Hauteur de ligne pour améliorer la lecture */
+    line-height: 1.4;
+    
+    /* Mise en majuscule subtile pour le style (facultatif) */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Ajustement pour les très petits écrans (téléphones) */
+@media (max-width: 600px) {
+    .para1 {
+        font-size: 1.2em; /* Réduit la taille sur mobile */
+        margin: 20px auto;
+    }
+}
+/* Styles de base  section 8*/
+        .section8 {
+            background-color: #000000; /* Fond noir */
+            padding: 20px 0;
+            overflow: hidden; /* Cache le contenu qui déborde pour le défilement */
+            margin-top: 20px;
+        }
+
+        /* Défilement SALE (Marquee) */
+        .sale-row {
+            white-space: nowrap; /* Empêche le retour à la ligne */
+            overflow: hidden;
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: bold;
+            line-height: 1.5;
+            padding: 5px 0;
+        }
+
+        .sale-track {
+            display: inline-block;
+            /* Dupliquer le contenu pour un défilement continu */
+            width: max-content;
+        }
+
+        .sale-item {
+            margin: 0 15px;
+            display: inline-block;
+        }
+
+        .dot {
+            margin: 0 5px;
+            display: inline-block;
+        }
+
+        /* Animation du haut (droite vers gauche) */
+        .sale-row--top .sale-track {
+            animation: scroll-left 30s linear infinite;
+        }
+
+        @keyframes scroll-left {
+            from { transform: translateX(0%); }
+            /* Défile l'équivalent de la moitié du contenu pour un loop parfait */
+            to { transform: translateX(-50%); }
+        }
+
+        /* Animation du bas (gauche vers droite) */
+        .sale-row--bottom .sale-track {
+            animation: scroll-right 30s linear infinite;
+        }
+
+        @keyframes scroll-right {
+            from { transform: translateX(-50%); } /* Commence à la moitié pour un alignement */
+            to { transform: translateX(0%); }
+        }
+
+        /* Section centrale (Infos) */
+        .section8-center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px 0;
+            color: #ffffff;
+            font-size: 18px;
+            font-weight: 500;
+        }
+
+        .center-item {
+            padding: 0 20px;
+        }
+
+        .center-sep {
+            width: 1px;
+            height: 20px;
+            background-color: #ffffff; /* Trait vertical blanc */
+            margin: 0;
+        }
+        
+        /* Duplication du contenu pour le défilement fluide */
+        /* Ceci est essentiel pour un loop sans espace vide */
+        .sale-track .content-duplicate {
+            display: inline;
+        }
+       /* --- Section 9 & 10 Styles de base --- */
+.section9, .section10 {
+    padding: 80px 5%;
+    background-color: #f7f7f7; /* Fond gris très clair */
+}
+
+/* Conteneur principal utilisant Flexbox */
+.div1-section9, .div1-section10 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Alternance d'ordre (Desktop) --- */
+/* Section 9: Image à Gauche, Texte à Droite */
+.div1-section9 .second-div-section9 { order: 1; }
+.div1-section9 .second1-div-section9 { order: 2; }
+
+/* Section 10: Texte à Gauche, Image à Droite (Inversion) */
+.div1-section10 .second1-div-section10 { order: 1; } /* Texte en première position */
+.div1-section10 .second-div-section10 { order: 2; } /* Image en deuxième position */
+
+
+/* --- Styles des éléments d'Image et de Texte (Communs) --- */
+.second-div-section9 img,
+.second-div-section10 img {
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.second1-div-section9,
+.second1-div-section10 {
+    max-width: 450px;
+}
+
+.second1-div-section9 h1,
+.second1-div-section10 h1 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    color: #222222;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.second1-div-section9 p,
+.second1-div-section10 p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #555555;
+}
+
+
+/* --- Media Queries pour la Réactivité (Sections 9 & 10) --- */
+@media (max-width: 900px) {
+    .div1-section9, .div1-section10 {
+        flex-direction: column; /* Empile verticalement */
+        gap: 40px;
+        text-align: center;
+    }
+
+    /* Réinitialisation de l'ordre sur mobile pour un meilleur affichage */
+    .div1-section9 > div,
+    .div1-section10 > div {
+        order: initial;
+    }
+    
+    .second1-div-section9 br,
+    .second1-div-section10 br {
+        display: none; /* Supprime les sauts de ligne rigides sur mobile */
+    }
+}
+/* --- Section 11 Styles --- */
+.section11 {
+    padding: 80px 5%;
+    background-color: #ffffff; /* Fond blanc */
+    text-align: center;
+}
+
+.section11 h1 {
+    font-size: 2.5em;
+    margin-bottom: 50px;
+    color: #222222;
+}
+
+.div1-section11 {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Espace entre les cartes */
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.second-div-section11,
+.second1-div-section11,
+.second2-div-section11 {
+    flex: 1; /* Permet aux cartes d'occuper un espace égal */
+    max-width: 370px;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.second-div-section11:hover,
+.second1-div-section11:hover,
+.second2-div-section11:hover {
+    transform: translateY(-5px); /* Léger effet de survol */
+}
+
+.second-div-section11 img,
+.second1-div-section11 img,
+.second2-div-section11 img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.div1-section11 a {
+    text-decoration: none;
+}
+
+.div1-section11 p {
+    color: #222222;
+    font-weight: bold;
+    font-size: 1.1em;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.div1-section11 p.size { /* Classe utilisée pour le texte descriptif */
+    color: #666666;
+    font-weight: normal;
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+.div1-section11 p.size br {
+    display: none; /* Assurez-vous que le texte ne se coupe pas mal */
+}
+
+
+/* --- Media Queries pour la réactivité (Section 11) --- */
+@media (max-width: 1100px) {
+    .div1-section11 {
+        flex-wrap: wrap; /* Permet aux cartes de passer à la ligne */
+    }
+}
+
+@media (max-width: 768px) {
+    .div1-section11 {
+        gap: 40px;
+    }
+    .second-div-section11,
+    .second1-div-section11,
+    .second2-div-section11 {
+        max-width: 80%; /* Cartes plus larges pour le mobile */
+    }
+}
+/* --- Section 12 Styles --- */
+.section12 {
+    padding: 60px 5%;
+    background-color: #f0f0f0; /* Un gris différent */
+}
+
+.div1-section12 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.second-div-section12 {
+    flex: 1; /* Chaque avantage prend un espace égal */
+    padding: 20px;
+}
+
+.second-div-section12 img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+.second-div-section12 p:first-of-type { /* Titre de l'avantage (Livraison gratuite, etc.) */
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.second-div-section12 p:last-of-type { /* Texte descriptif */
+    font-size: 0.95em;
+    color: #666666;
+    line-height: 1.4;
+}
+
+.second-div-section12 p:last-of-type br {
+    display: none; /* Cache les sauts de ligne pour une meilleure mise en page */
+}
+
+
+/* --- Media Queries pour la réactivité (Section 12) --- */
+@media (max-width: 768px) {
+    .div1-section12 {
+        flex-direction: column; /* Empile les avantages verticalement */
+        gap: 50px;
+    }
+
+    .second-div-section12 {
+        max-width: 350px;
+        margin: 0 auto; /* Centre les blocs d'avantages */
+    }
+}
+/* --- Styles du Footer --- */
+.site-footer {
+    background-color: #222222; /* Fond sombre élégant */
+    color: #f0f0f0; /* Texte clair */
+    padding: 60px 5%;
+    font-size: 1em;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto 40px; /* Ajoute un espace avant le bandeau de copyright */
+    flex-wrap: wrap; /* Permet aux colonnes de passer à la ligne sur les petits écrans */
+    gap: 30px;
+}
+
+.footer-col {
+    flex-grow: 1; /* Permet aux colonnes de grandir */
+    min-width: 180px; /* Largeur minimale pour éviter un étirement excessif */
+}
+
+/* --- Style de Marque --- */
+.footer-logo {
+    display: block;
+    text-decoration: none;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-logo h1 {
+    font-size: 1.4em;
+    font-weight: bold;
+}
+
+.footer-description {
+    line-height: 1.6;
+    color: #aaaaaa;
+    margin-bottom: 20px;
+}
+
+/* --- Style des Liens de Navigation --- */
+.footer-col h3 {
+    font-size: 1.1em;
+    color: #ffffff;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #aaaaaa;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #ffffff; /* Surlignage blanc au survol */
+}
+
+/* --- Réseaux Sociaux & Paiement --- */
+.social-links a {
+    color: #aaaaaa;
+    font-size: 1.4em;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #007bff; /* Couleur d'accentuation pour les icônes */
+}
+
+.payment-icons i {
+    font-size: 2.2em;
+    margin-right: 10px;
+    color: #aaaaaa;
+}
+
+/* --- Bandeau de Copyright --- */
+.footer-bottom {
+    border-top: 1px solid #444444; /* Séparateur subtil */
+    padding-top: 20px;
+    text-align: center;
+    color: #888888;
+    font-size: 0.9em;
+}
+
+.footer-bottom p {
+    margin: 5px 0;
+}
+
+
+/* --- Media Queries (Réactivité) --- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Empile les colonnes verticalement */
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .footer-col {
+        min-width: 100%;
+    }
+
+    .footer-brand, .footer-links {
+        padding-bottom: 20px;
+        border-bottom: 1px solid #333333;
+    }
+
+    .social-links {
+        display: flex;
+        justify-content: center;
+    }
+
+    .payment-icons {
+        display: flex;
+        justify-content: center;
+    }
+}
+/* Modal overlay */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  z-index: 9998;
+  overflow-y: auto;
+  background: rgba(0,0,0,0.6);
+  transition: opacity 0.3s ease;
+}
+
+.modal.open {
+  display: block;
+  animation: fadeIn 0.3s forwards;
+}
+
+.modal-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.modal-panel {
+  position: relative;
+  max-width: 900px;
+  margin: 80px auto;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  animation: slideIn 0.4s ease-out;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5em;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Modal content grid */
+.modal-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.modal-image-wrap {
+  flex: 1 1 50%;
+  padding: 20px;
+}
+
+.modal-image-wrap img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.modal-image-wrap img:hover {
+  transform: scale(1.05);
+}
+
+.modal-info {
+  flex: 1 1 50%;
+  padding: 20px;
+}
+
+.modal-info h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.modal-info p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.modal-size {
+  margin-bottom: 15px;
+}
+
+.modal-size select {
+  padding: 5px 10px;
+  font-size: 1em;
+}
+
+.modal-actions button,
+.modal-actions a {
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+/* Cart message animations */
+.cart-message {
+  position: fixed;
+  top: 20px;
+  right: -300px;
+  background: #28a745;
+  color: white;
+  padding: 1em 2em;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  font-weight: bold;
+  z-index: 9999;
+  transition: right 0.5s ease, opacity 0.5s ease;
+  opacity: 0;
+}
+
+.cart-message.show {
+  right: 20px;
+  opacity: 1;
+}
+
+.cart-message.error {
+  background: #dc3545;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideIn {
+  from {transform: translateY(-50px); opacity:0;}
+  to {transform: translateY(0); opacity:1;}
+}
+
+/* Bouton Ajouter animation */
+.btn-primary:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
